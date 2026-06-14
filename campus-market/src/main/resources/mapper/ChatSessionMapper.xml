@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.example.mapper.ChatSessionMapper">
+
+    <!-- 根据用户ID获取会话列表 -->
+    <select id="selectByUserId" resultType="org.example.entity.ChatSession">
+        SELECT * FROM chat_session
+        WHERE user_id = #{userId}
+        ORDER BY update_time DESC
+    </select>
+
+    <!-- 根据用户ID和目标用户ID获取会话 -->
+    <select id="selectByUserIdAndTargetId" resultType="org.example.entity.ChatSession">
+        SELECT * FROM chat_session
+        WHERE user_id = #{userId} AND target_id = #{targetId}
+    </select>
+
+    <!-- 根据用户ID获取未读消息总数 -->
+    <select id="selectUnreadCountByUserId" resultType="java.lang.Integer">
+        SELECT COALESCE(SUM(unread_count), 0) FROM chat_session
+        WHERE user_id = #{userId}
+    </select>
+
+</mapper>

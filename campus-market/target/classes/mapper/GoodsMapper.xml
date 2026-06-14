@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+
+<mapper namespace="org.example.mapper.GoodsMapper">
+    <select id="listGoods" resultType="org.example.entity.Goods">
+        SELECT
+            g.*,
+            (
+                SELECT COUNT(*)
+                FROM comment c
+                WHERE c.goods_id = g.id
+            ) AS comment_count
+        FROM goods g
+        ORDER BY g.create_time DESC
+    </select>
+</mapper>

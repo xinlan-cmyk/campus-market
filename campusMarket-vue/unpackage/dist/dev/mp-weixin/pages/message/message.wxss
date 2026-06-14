@@ -1,0 +1,154 @@
+/* 水平间距 */
+/* 水平间距 */
+.message-container {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+.header {
+  background: #fff;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.title {
+  font-size: 32rpx;
+  color: #333;
+  font-weight: bold;
+}
+.unread {
+  font-size: 26rpx;
+  color: #667eea;
+}
+.section {
+  background: #fff;
+  margin-bottom: 20rpx;
+}
+.section-header {
+  font-size: 28rpx;
+  color: #999;
+  padding: 20rpx 30rpx;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+.chat-list {
+  padding: 0 20rpx;
+}
+.chat-item {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+.chat-item:last-child {
+  border-bottom: none;
+}
+.chat-avatar {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  margin-right: 20rpx;
+}
+.chat-info {
+  flex: 1;
+}
+.chat-title {
+  font-size: 28rpx;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+}
+.chat-desc {
+  font-size: 26rpx;
+  color: #999;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chat-right {
+  text-align: right;
+}
+.chat-time {
+  font-size: 22rpx;
+  color: #999;
+  margin-bottom: 10rpx;
+}
+.chat-unread {
+  display: inline-block;
+  min-width: 36rpx;
+  height: 36rpx;
+  background: #ff4d4f;
+  color: #fff;
+  border-radius: 18rpx;
+  font-size: 22rpx;
+  line-height: 36rpx;
+  text-align: center;
+  padding: 0 10rpx;
+}
+.empty {
+  text-align: center;
+  padding: 100rpx 0;
+}
+.empty .empty-text {
+  font-size: 32rpx;
+  color: #999;
+  margin-top: 30rpx;
+}
+.message-list {
+  padding: 20rpx;
+}
+.message-item {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+.message-icon {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 50%;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+  position: relative;
+}
+.unread-dot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 16rpx;
+  height: 16rpx;
+  background: #ff4d4f;
+  border-radius: 50%;
+}
+.message-content {
+  flex: 1;
+}
+.message-title {
+  font-size: 28rpx;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+}
+.message-desc {
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 10rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.message-time {
+  font-size: 22rpx;
+  color: #999;
+}
+.message-type {
+  margin-left: 20rpx;
+}

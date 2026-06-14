@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+
+<mapper namespace="org.example.mapper.CommentMapper">
+
+    <select id="selectByGoodsId" resultType="org.example.entity.Comment">
+        SELECT
+            c.*,
+            u.username,
+            u.avatar
+        FROM comment c
+                 LEFT JOIN user u
+                           ON c.user_id = u.id
+        WHERE c.goods_id = #{goodsId}
+        ORDER BY c.create_time DESC
+    </select>
+
+</mapper>
